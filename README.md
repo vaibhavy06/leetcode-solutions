@@ -868,4 +868,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhavy06/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Database
+|  |
+| ------- |
+| [0511-game-play-analysis-i](https://github.com/vaibhavy06/leetcode-solutions/tree/master/0511-game-play-analysis-i) |
 <!---LeetCode Topics End-->
