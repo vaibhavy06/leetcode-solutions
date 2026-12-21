@@ -687,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vaibhavy06/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/vaibhavy06/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0052-n-queens-ii](https://github.com/vaibhavy06/leetcode-solutions/tree/master/0052-n-queens-ii) |
 | [0257-binary-tree-paths](https://github.com/vaibhavy06/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/vaibhavy06/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/vaibhavy06/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
@@ -935,4 +936,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/vaibhavy06/leetcode-solutions/tree/master/0202-happy-number) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/vaibhavy06/leetcode-solutions/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
